@@ -1,0 +1,5 @@
+{
+    "BB": "data\\bg5-5bbs10m.seed",
+    "Control (empty cavity)": "data\\bg5-5cavity10m.seed",
+    "Surface (no cavity)": "data\\bg5-5control10m.seed"
+}
